@@ -38,7 +38,7 @@ $:ffmpeg -re -i ~/ShareVM/test_stream/Avengers2.mp4 -vcodec copy -acodec copy -f
 $:ffplay rtmp://localhost/live/test
 
 说明：Avengers2.mp4可通过安装oflaDemo后到
-$RED5_HOME/red5-server/webapps/oflaDemo/streams
+$RED5_HOME/webapps/oflaDemo/streams
 下获取
 
 
