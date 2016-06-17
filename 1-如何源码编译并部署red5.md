@@ -11,7 +11,7 @@
 
 ## 2 部署
 * mkdir -p /usr/share/red5
-* export RED5_HOME=/usr/share/red5
+* export RED5_HOME=/usr/share/red5/red5-server
 * 使用刚才编译的最新gz包
   - 拷贝刚编译好的包到$RED5_HOME
   - 解压
